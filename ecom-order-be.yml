@@ -1,0 +1,5 @@
+info:
+  app:
+    name: ecom-order-backend
+    version: 0.0.1-SNAPSHOT
+    description: E-Commerce Order Backend REST API

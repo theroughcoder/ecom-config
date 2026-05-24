@@ -1,0 +1,5 @@
+info:
+  app:
+    name: ecom-backend
+    version: 0.0.1-SNAPSHOT
+    description: E-Commerce Product Backend REST API

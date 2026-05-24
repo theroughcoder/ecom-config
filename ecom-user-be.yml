@@ -1,0 +1,9 @@
+logging:
+  level:
+    web: DEBUG
+
+info:
+  app:
+    name: ecom-user-backend
+    version: 0.0.1-SNAPSHOT
+    description: E-Commerce User Backend REST API
