@@ -1,3 +1,11 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/ecom_user_db}
+    username: ${SPRING_DATASOURCE_USERNAME:postgres}
+
+cors:
+  allowed-origin: ${CORS_ALLOWED_ORIGIN:http://localhost:3000}
+
 logging:
   level:
     web: DEBUG
