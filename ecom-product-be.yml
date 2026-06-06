@@ -9,6 +9,6 @@ jwt:
 
 info:
   app:
-    name: ecom-backend
+    name: ecom-product-be
     version: 0.0.1-SNAPSHOT
     description: E-Commerce Product Backend REST API
