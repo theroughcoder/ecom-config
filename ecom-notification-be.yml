@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/notification_db}
+    username: ${SPRING_DATASOURCE_USERNAME:postgres}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+
+info:
+  app:
+    name: ecom-notification-backend
+    version: 0.0.1-SNAPSHOT
+    description: E-Commerce Notification Backend REST API
